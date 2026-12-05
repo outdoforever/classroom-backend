@@ -24,8 +24,8 @@ const securityMiddleware = async (req: Request, res: Response, next: NextFunctio
                 message = "User request limit exceeded(10 per minute).Please wait.";
                 break;
             default:
-                limit = 5;
-                message = "Guest request limit exceeded(5 per minute). Please sign up for higher limits.";
+                limit = 60;
+                message = "Guest request limit exceeded(60 per minute). Please sign up for higher limits.";
                 break;
         }
 
